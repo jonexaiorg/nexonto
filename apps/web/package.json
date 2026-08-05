@@ -1,0 +1,31 @@
+{
+  "name": "@nexonto/web",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "typecheck": "tsc -p tsconfig.json"
+  },
+  "dependencies": {
+    "@nexonto/contracts": "1.0.0",
+    "@nexonto/domain": "1.0.0",
+    "@xyflow/react": "12.11.2",
+    "dagre": "0.8.5",
+    "i18next": "26.3.6",
+    "immer": "11.1.15",
+    "lucide-react": "1.27.0",
+    "react": "19.2.8",
+    "react-dom": "19.2.8",
+    "react-i18next": "17.0.11",
+    "zustand": "5.0.14"
+  },
+  "devDependencies": {
+    "@types/dagre": "0.7.54",
+    "@types/react": "19.2.17",
+    "@types/react-dom": "19.2.3",
+    "@vitejs/plugin-react": "6.0.4",
+    "vite": "8.1.5"
+  }
+}

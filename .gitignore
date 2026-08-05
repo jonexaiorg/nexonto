@@ -1,0 +1,10 @@
+node_modules/
+**/dist/
+**/.vite/
+data/*.db
+data/*.db-*
+*.log
+.env
+.env.local
+playwright-report/
+test-results/

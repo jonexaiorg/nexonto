@@ -1,0 +1,29 @@
+{
+  "name": "nexonto-ontology-studio",
+  "version": "1.0.0",
+  "license": "Apache-2.0",
+  "private": true,
+  "type": "module",
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "dev:web": "npm run dev -w @nexonto/web",
+    "dev:server": "npm run dev -w @nexonto/server",
+    "build": "npm run build -w @nexonto/web && npm run build -w @nexonto/server",
+    "typecheck": "npm run typecheck --workspaces --if-present",
+    "test": "vitest run",
+    "test:e2e": "playwright test",
+    "start": "npm run start -w @nexonto/server"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.62.0",
+    "@types/node": "26.1.2",
+    "typescript": "7.0.2",
+    "vitest": "4.1.10"
+  },
+  "engines": {
+    "node": ">=24.0.0"
+  }
+}
