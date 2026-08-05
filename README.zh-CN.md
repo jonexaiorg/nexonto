@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="apps/web/dist/assets/Jonex-logo.svg" alt="NEXONTO" width="420" />
+  <img src="apps/web/public/assets/Jonex-logo.svg" alt="NEXONTO" width="420" />
 </p>
 
 <p align="center">
